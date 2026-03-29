@@ -261,29 +261,6 @@ This is a hackathon demo, so there are important limits:
 
 ---
 
-## What I would do next with more time
-
-- support many tickers, not only DUOL
-- add deeper SEC filing parsing
-- add caching and retry logic for failed fetches
-- add tests for pipeline and API routes
-- add stronger source validation and freshness tracking
-- add true assumption sensitivity controls in the UI
-- export to PowerPoint or PDF automatically
-- improve the reasoning layer with clearer traces and evaluation
-
----
-
-## Notes for submission
-
-In the final hackathon submission I would also include:
-- a short demo video
-- a one-page write-up
-- key design decisions and trade-offs
-- the main libraries, APIs, and AI tools used
-
----
-
 ## Disclaimer
 
 This project is a student hackathon demo made with public information.  
