@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+!.env.example
+
+frontend/.next/
+frontend/node_modules/
+frontend/.git/
+
+backend/app/data/raw/
+backend/app/data/processed/

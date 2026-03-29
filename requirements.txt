@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+requests
+beautifulsoup4
+pydantic
+yfinance
+matplotlib
+jinja2
+python-dotenv
+openai
+pypdf
